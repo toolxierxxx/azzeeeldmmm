@@ -1,0 +1,6 @@
+{
+  "name": "Azeel DM",
+  "description": "Professional Instagram DM automation platform featuring a multi-step builder, follower checks, customizable comment replies, and an interactive real-time webhook sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
